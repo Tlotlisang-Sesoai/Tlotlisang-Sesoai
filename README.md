@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Tlotlisang Gloria Sesoai 👋
 
-<!--
-**Tlotlisang-Sesoai/Tlotlisang-Sesoai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Software Developer with a Diploma in Systems Development.
+I build Android and Java applications with SQL databases.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+Java • Android Studio • SQL • Software Testing • Git
+Technical Support (CompTIA A+) • Security (CompTIA Security+)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Featured Projects
+Coming soon: my Android, Java and Database school projects
+
+### 💼 Looking For
+Junior Software Developer / Software Development Intern / IT Intern roles
+Also open to Technical Support / Desktop Support / Help Desk positions in Gauteng, South Africa
+
+## 📫 Contact
+Email: sesoaitlotli@gmail.com 
+GitHub: github.com/Tlotlisang-Sesoai
