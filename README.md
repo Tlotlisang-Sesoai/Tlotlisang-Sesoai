@@ -47,11 +47,11 @@
 
 | Project | Description | Achievement / Stack |
 |---------|-------------|---------------------|
-| **Hospital Management** | CRUD data layer for patient/doctor records using JDBC | Clean, parameterized Java architecture · JDBC · MySQL |
-| **Financial Flashcards** | Android flashcard app with local SQLite storage | Full CRUD mobile app · Java · XML · SQLite |
-| **Tutoring Database** | Relational schema linking students, tutors, and sessions | Normalized schema & FK relationships · MySQL |
-| **Sales Management** | Desktop database for a baby clothes retail business | Real-world client pitch · MS Access |
-| **Mortgage Calculator** | Desktop calculator for monthly bond repayments | Input validation & error handling · Java Swing |
+| [**Hospital Management**](https://github.com/Tlotlisang-Sesoai/hospital-management-java) | CRUD data layer for patient/doctor records using JDBC | Clean, parameterized Java architecture · JDBC · MySQL |
+| [**Financial Flashcards**](https://github.com/Tlotlisang-Sesoai/Financial-Flashcards-Android-App) | Android flashcard app with local SQLite storage | Full CRUD mobile app · Java · XML · SQLite |
+| [**Tutoring Database**](https://github.com/Tlotlisang-Sesoai/tutoring-database-mysql) | Relational schema linking students, tutors, and sessions | Normalized schema & FK relationships · MySQL |
+| [**Sales Management**](https://github.com/Tlotlisang-Sesoai/sales-management-access) | Desktop database for a baby clothes retail business | Real-world client pitch · MS Access |
+| [**Mortgage Calculator**](https://github.com/Tlotlisang-Sesoai/mortgage-calculator-java) | Desktop calculator for monthly bond repayments | Input validation & error handling · Java Swing |
 
 ---
 
